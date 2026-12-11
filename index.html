@@ -9,9 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,700&display=swap">
 <style>
+a:focus-visible{outline:3px solid #134ba5;outline-offset:3px;box-shadow:0 0 0 3px #fff}
 :root{--cream:#f4efe8;--band:#ebe3d7;--card:#fbf8f3;--ink:#181712;--muted:#4a4740;--coral:#a63f3c;--coral-dark:#8a3330;--line:rgba(24,23,18,0.14)}
 *{box-sizing:border-box}
-a:focus-visible{outline:3px solid #134ba5;outline-offset:3px;box-shadow:0 0 0 3px #fff}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:19px;line-height:1.6}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
@@ -52,12 +52,12 @@ section{padding:88px 0}
 .callout{font-size:24px;font-weight:700;line-height:1.35}
 .turn{color:var(--coral);font-weight:600;font-size:21px}
 .band{background:var(--band)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.cards{display:grid;grid-template-columns:1fr;gap:24px}@media (min-width:860px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .card{background:var(--card);border:1px solid rgba(24,23,18,0.1);border-radius:12px;padding:32px;display:flex;flex-direction:column;gap:14px}
 .card .num{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:15px;color:var(--coral);letter-spacing:.1em}
 .card p{color:var(--muted)}
 .tags{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.04em;color:var(--muted);line-height:1.7;border-top:1px solid var(--line);padding-top:14px;margin-top:auto}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
+.steps{display:grid;grid-template-columns:1fr;gap:32px}@media (min-width:560px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .step{display:flex;flex-direction:column;gap:12px;position:relative}
 .step .n{width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:'JetBrains Mono',ui-monospace,monospace;font-size:15px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
 .step p{color:var(--muted);font-size:17px}
@@ -66,7 +66,7 @@ section{padding:88px 0}
 .simple{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}.simple li{display:flex;gap:14px;align-items:flex-start;font-size:18px;line-height:1.45}.simple span{flex:0 0 28px;height:28px;border-radius:50%;background:var(--coral);color:#fff;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
 .ba{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:48px}.panel{background:var(--card);border:1px solid rgba(24,23,18,0.1);border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center}.panel .tag{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}.panel p.t{font-weight:700;font-size:21px}
 .offer{background:var(--card);border-radius:12px;border:1px solid rgba(24,23,18,0.1);padding:28px;display:flex;flex-direction:column;gap:10px;border-top:4px solid var(--coral)}
-.offer p{color:var(--muted);font-size:18px}
+.offer p{color:var(--muted);font-size:18px}.offer p.fit{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--coral);margin:0}
 .check{list-style:none;padding:0;display:flex;flex-direction:column;gap:14px}
 .check li{display:flex;gap:14px;align-items:flex-start}
 .check li::before{content:"";flex:0 0 22px;height:22px;margin-top:4px;border-radius:50%;background:var(--coral) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
@@ -101,7 +101,7 @@ footer{padding:28px 0;font-family:'JetBrains Mono',ui-monospace,monospace;font-s
 <p class="label">People · Systems · Practical AI</p>
 <h1>When your most experienced employees walk out the door, what walks out with them?</h1>
 <hr class="rule">
-<p class="lead">I help manufacturers and skilled trades businesses capture what their most experienced people know and turn it into clear standards and training anyone can learn. Your team gets stronger today, and your business is protected tomorrow.</p>
+<p class="lead">I help owner-led manufacturers and skilled trades businesses capture what their most experienced people know and turn it into clear standards and training anyone can learn. Your team gets stronger today, and your business is protected tomorrow.</p>
 <ol class="simple">
 <li><span>1</span>Tell me who your key people are.</li>
 <li><span>2</span>I’ll interview them, record how they work, and capture what they know.</li>
@@ -113,7 +113,7 @@ footer{padding:28px 0;font-family:'JetBrains Mono',ui-monospace,monospace;font-s
 </div>
 </div>
 <div class="media">
-<img class="hero-img" src="assets/workshop-1.jpg" alt="An experienced worker explaining a task to a younger teammate in a workshop" width="1200" height="800">
+<img class="hero-img" src="assets/workshop-1.jpg" alt="An experienced worker explaining a task to a younger teammate in a workshop" width="1200" height="900">
 </div>
 </div>
 </section>
@@ -205,7 +205,7 @@ footer{padding:28px 0;font-family:'JetBrains Mono',ui-monospace,monospace;font-s
 <div class="steps">
 <div class="step"><div class="n">01</div><h3>Listen</h3><p>I spend time with leaders and employees, watch how work really gets done, and hear from the people closest to the challenges.</p></div>
 <div class="step"><div class="n">02</div><h3>Diagnose</h3><p>I pinpoint the gaps, bottlenecks, and knowledge that lives with only one person.</p></div>
-<div class="step"><div class="n">03</div><h3>Build</h3><p>We create right-sized solutions together with the people who’ll use them.</p></div>
+<div class="step"><div class="n">03</div><h3>Build</h3><p>We create right-sized solutions together with the people who will use them.</p></div>
 <div class="step"><div class="n">04</div><h3>Sustain</h3><p>I support the rollout with training and clear ownership, so your team keeps it going.</p></div>
 </div>
 <p class="tagline narrow">The goal isn’t simply to leave you with recommendations. It’s to leave your people better equipped to move forward.</p>
@@ -242,15 +242,15 @@ footer{padding:28px 0;font-family:'JetBrains Mono',ui-monospace,monospace;font-s
 <p class="label">Ways to get started</p>
 <h2>You don’t have to start big.</h2>
 <hr class="rule">
-<p class="muted">Every business is different, so every engagement is built around your priorities, your people, and your readiness for change.</p>
+<p class="muted">Here are four ways to start. You only need one, and we’ll choose it together based on your priorities, your people, and your readiness for change.</p>
 </div>
 <div class="offers">
-<div class="offer"><h3>Focused Diagnostic</h3><p>One challenge, a clear look, and next steps you can act on. In 2 to 3 weeks, you leave with a clear 90-day plan.</p></div>
-<div class="offer"><h3>Readiness Assessment</h3><p>A full look at your people, processes, and risks, so you know where to focus first.</p></div>
-<div class="offer"><h3>Knowledge Capture &amp; Transfer Pilot</h3><p>Start with one critical role or process, and see the results before going further.</p></div>
-<div class="offer"><h3>Implementation &amp; Ongoing Advisory</h3><p>Build and strengthen systems, training programs, and operational capabilities through project-based or fractional advisory support.</p></div>
+<div class="offer"><p class="fit">Most clients start here</p><h3>Focused Diagnostic</h3><p>One challenge, a clear look, and next steps you can act on. In 2 to 3 weeks, you leave with a clear 90-day plan.</p></div>
+<div class="offer"><p class="fit">Best if you’re not sure where the risks are</p><h3>Readiness Assessment</h3><p>A full look at your people, processes, and risks, so you know where to focus first.</p></div>
+<div class="offer"><p class="fit">Best if you know who your Bob is</p><h3>Knowledge Capture &amp; Transfer Pilot</h3><p>Start with one critical role or process, and see the results before going further.</p></div>
+<div class="offer"><p class="fit">Best if you’re ready to build</p><h3>Implementation &amp; Ongoing Advisory</h3><p>Build and strengthen systems, training programs, and operational capabilities through project-based or fractional advisory support.</p></div>
 </div>
-<p class="turn">Not sure where to begin? Let’s start with a conversation.</p>
+<p class="turn">Not sure which fits? That’s what the discovery call is for.</p>
 </div>
 </section>
 
